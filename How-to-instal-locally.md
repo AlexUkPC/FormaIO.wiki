@@ -5,11 +5,11 @@ In Terminal
 `docker-compose run --rm web_formaio bin/rails webpacker:install`(when ask to override webpacker.yml answer n)  
 `cd ..`  
 `cd FormaIO`  
-`docker-compose up`  
-Acces it at in browser at `localhost:3023`(Press on Migrate button if asked)  
+`docker-compose up` or `docker-compose up -d`(detached mode)
+Access it at in browser at `localhost:3023`(Press on Migrate button if asked)  
 
 
 To use a custom local address:  
 In file `Windows/system32/drivers/etc/hosts`(open it with Admin right access) add `127.65.43.43 formaio.local`  
 Open cmd(Run as administrator) `netsh interface portproxy add v4tov4 listenport=80 listenaddress=127.65.43.43 connectport=3023 connectaddress=127.0.0.1`  
-Restart the container with `docker-compose stop` and `docker-compose up -d`
+Restart the container in terminal with Ctrl+C(or `docker-compose stop` if it's started in detached mode) and `docker-compose up -d`
