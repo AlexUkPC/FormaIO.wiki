@@ -3,8 +3,10 @@ In Terminal
 `cd FormaIO`  
 `cp -r env_example/ .env`  
 `docker-compose run --rm web_formaio bin/rails webpacker:install`(when ask to override webpacker.yml answer n)  
+`cd ..`  
+`cd FormaIO`  
 `docker-compose up`  
-Acces it at `localhost:3023`(Press on Migrate button)  
+Acces it at in browser at `localhost:3023`(Press on Migrate button if asked)  
 
 
 To use a custom local address:  
