@@ -1,3 +1,5 @@
+Requirements: WSL2 with Ubuntu 20.04 and Docker app
+
 In Terminal  
 `git clone https://github.com/AlexUkPC/FormaIO --config core.autocrlf=input`  
 `cd FormaIO`  
