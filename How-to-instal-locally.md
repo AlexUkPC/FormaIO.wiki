@@ -1,4 +1,4 @@
-## Requirements: WSL2 with Ubuntu 20.04 and Docker app
+## Requirements: WSL2 with Ubuntu 20.04, Windows Terminal and Docker app
 
 ***
 
