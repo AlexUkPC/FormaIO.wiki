@@ -8,8 +8,12 @@
 > > ## Open it with terminal    
 > > > 1.     git checkout main
 > > > 2.     git pull origin main
+# 2. In case of added gems
+> ## In terminal  
+>     docker-compose run --rm web_formaio bundle  
 
-# 2. Restart server  
+>     docker-compose run --rm webpack_dev_server_formaio bundle
+# 3. Restart server  
 > ## In terminal  
 > 1.     docker-compose stop    
 > 2.     docker-compose up -d
