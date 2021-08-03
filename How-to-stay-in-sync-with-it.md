@@ -17,3 +17,5 @@
 > ## In terminal  
 > 1.     docker-compose stop    
 > 2.     docker-compose up -d
+# 4. In case of changes in DB  
+> in browser press on Migrate button
