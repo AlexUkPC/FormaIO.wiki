@@ -13,7 +13,6 @@ Error like this: Could not find <gem_name> in any of the sources (Bundler::GemNo
 > ## In terminal  
 >     docker-compose run --rm web_formaio bundle  
 
->     docker-compose run --rm webpack_dev_server_formaio bundle
 # 3. Restart server  
 > ## In terminal  
 > 1.     docker-compose stop    
