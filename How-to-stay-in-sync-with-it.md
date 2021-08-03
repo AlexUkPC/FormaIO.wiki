@@ -8,7 +8,8 @@
 > > ## Open it with terminal    
 > > > 1.     git checkout main
 > > > 2.     git pull origin main
-# 2. In case of added gems
+# 2. In case of added gems  
+Error like this: Could not find <gem_name> in any of the sources (Bundler::GemNotFound)
 > ## In terminal  
 >     docker-compose run --rm web_formaio bundle  
 
